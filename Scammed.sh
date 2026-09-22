@@ -20,13 +20,25 @@ read goon
 
 case $goon in 
   1)
-    echo "You I want to rethink my life choices system; Im a dumbass who needs recollection"
+    echo "You I want to rethink my life choices system; Im a little special guy who needs recollection"
   	echo "so you chose to rethink your life choices huh? well heres $pptx amount of seconds to think about what you have done."
   	sleep 6
   	clear
   	echo "think"
+    
+    oldstty=$(stty -g)
+
+     cleanup() {
+         stty "$oldstty"
+        }
+
+      trap cleanup EXIT
+
+      stty intr undef
+
   	sleep $pptx
   	echo "hope you feel better about yourself."
+    stty intr '^C'
   	exit 0
   ;;
 
