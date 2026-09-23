@@ -1,6 +1,10 @@
 #!/bin/bash
 echo "hello there, this is a peak sim of a scammer to prepare you for future scammers. (this is just for fun)"
 sleep 2
+echo "please type in the name u want to be called by:"
+read name 
+ sed -i "s/^name:.*/name: $name/" Name.txt
+
 echo "do you want to continue? (choose the numbers from now on k?)"
 echo " if you didnt notice before; (choose the numbers from now on k?)"
 echo "1) Yes"

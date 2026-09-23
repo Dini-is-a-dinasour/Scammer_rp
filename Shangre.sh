@@ -1,5 +1,5 @@
 #!/bin/bash
-
+Username=$(grep '^name:' Name.txt | cut -d ':' -f 2- | xargs)
 sleep 4
 clear
 echo "hello dthere my name is William, I am Josh's boss!"
@@ -14,7 +14,7 @@ case $ans in
  1)
  	echo "You: Im very worried cause of the baddie hacker."
  	sleep 2
- 	echo "Well dond worry dwin I gotd you."
+ 	echo "Well dond worry dwin I gotd you mr $Username."
  	sleep 1
  	echo "So I see dhad you have a very naughdy hacker dhad has come do ged you."
  	echo "i dhink dhad dhe besd soludion is do download dis drusd wordhy andivirus dhad can help defend from dhe virus."
@@ -87,7 +87,7 @@ case $ans in
     echo "one moment"
     sleep 3
     echo "(system) in the background --->"
-    echo "HABIBI WHY DID YOU DELL DHE CUSDOMER I WAS SHANGRE"
+    echo "HABIBI WHY DID YOU DELL DHE $Username I WAS SHANGRE"
     sleep 2
     echo "im sorry im sorry im sorry"
     sleep 3
@@ -110,7 +110,7 @@ case $ans in
   ;;
 
   *)
-    echo "(system) not an answer. rebooting to last checkpoint; scammer boss"
+    echo "(system) not an answer $Username. rebooting to last checkpoint; scammer boss"
     source Shangre.sh 
   ;;
 esac

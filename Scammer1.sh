@@ -5,11 +5,12 @@ do
  echo "(scammer calling)"
  echo "beep beep (ringtone)"
 done
+Username=$(grep '^name:' Name.txt | cut -d ':' -f 2- | xargs)
 
 echo "(you pick up the phone)"
 echo "scammer: 'hello, how are you doing duday sir?"
 read $usless
-echo "You: Im doing amazing big boi, what can i possibly do to satisfy your urge?"
+echo "You: Im doing amazing big boi, my name is $Username what can i possibly do to satisfy your urge?"
 sleep 2
 echo "well ids aboud do ged worse sir."
 sleep 3
@@ -35,7 +36,7 @@ read an
   2)
    echo "Oh no dady what can I ever do? Please tell me fast! "
   	sleep 3
-	echo "Righd now dhe besd opdion is dto give me access do dhe compuder so dhad I can sdop dhe dhread."
+	echo "Righd now dhe besd opdion is dto give me access do dhe compuder so dhad I can sdop dhe dhread Mr $Username . "
 	;;
 
  *)
@@ -43,7 +44,7 @@ read an
     sleep 4
     echo "(system) to your horror, a full on hand comes soaring through the phone connecting to your face"
     sleep 7
-    echo "you died, you will be sent back to the start of the scam conversation, good luck and dont fumble."
+    echo "you died, $Username, you will be sent back to the start of the scam conversation, good luck and dont fumble."
     sleep 3
     source Scammer1.sh
  esac
