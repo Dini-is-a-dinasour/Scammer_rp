@@ -1,10 +1,17 @@
 #!/bin/bash
-for i in {1..6}
-do
+
+
  sleep 1
+ counter=1
  echo "(scammer calling)"
- echo "beep beep (ringtone)"
+ 
+ while [ $counter -le 2 ]; do
+ 
+ aplay "iphone Ringtone.wav" &>/dev/null
+ ((counter+=1))
+
 done
+
 Username=$(grep '^name:' Name.txt | cut -d ':' -f 2- | xargs)
 
 echo "(you pick up the phone)"
