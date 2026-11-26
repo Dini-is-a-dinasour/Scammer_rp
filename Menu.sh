@@ -6,7 +6,6 @@ read name
  sed -i "s/^name:.*/name: $name/" Name.txt
 
 echo "do you want to continue? (choose the numbers from now on k?)"
-echo " if you didnt notice before; (choose the numbers from now on k?)"
 echo "1) Yes"
 echo "2) No"
 
